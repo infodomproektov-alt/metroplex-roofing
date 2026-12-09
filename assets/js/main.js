@@ -1,11 +1,6 @@
 (()=>{const h=document.querySelector('.header');addEventListener('scroll',()=>h?.classList.toggle('scrolled',scrollY>18));const b=document.querySelector('.burger'),m=document.querySelector('.mobile-nav');b?.addEventListener('click',()=>{const o=m.classList.toggle('open');b.setAttribute('aria-expanded',String(o));document.body.style.overflow=o?'hidden':''});m?.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{m.classList.remove('open');document.body.style.overflow=''}));})();
 
 (function(){
-  function assetsPrefix(){
-    var path = window.location.pathname || '';
-    if (path.indexOf('/ru/') !== -1 || path.indexOf('/uk/') !== -1) return '../';
-    return '';
-  }
   function isUk(){
     return (document.documentElement.lang || '').toLowerCase().indexOf('uk') === 0 || (window.location.pathname || '').indexOf('/uk/') !== -1;
   }
@@ -57,7 +52,7 @@
     }
   }
   document.addEventListener('DOMContentLoaded', function(){
-    fetch(assetsPrefix() + 'assets/data/site-settings.json', {cache:'no-store'})
+    fetch('/assets/data/site-settings.json', {cache:'no-store'})
       .then(function(r){ return r.ok ? r.json() : null; })
       .then(applySiteSettings)
       .catch(function(){});
