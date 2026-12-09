@@ -35,9 +35,9 @@ exports.handler = async (event) => {
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ chat_id: chatId, text, disable_web_page_preview: true })
     });
-    if (!tgRes.ok) {
-      const details = await tgRes.text();
-      return { statusCode: 502, headers, body: JSON.stringify({ ok: false, error: 'telegram_failed', details }) };
+    const tgData = await tgRes.json().catch(() => null);
+    if (!tgRes.ok || !tgData || tgData.ok !== true || !tgData.result || !tgData.result.message_id) {
+      return { statusCode: 502, headers, body: JSON.stringify({ ok: false, error: 'telegram_failed' }) };
     }
     return { statusCode: 200, headers, body: JSON.stringify({ ok: true }) };
   } catch (error) {
