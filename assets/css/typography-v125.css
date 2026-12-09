@@ -132,3 +132,16 @@ main small,.article-content small,.content-card small{font-size:13.5px;line-heig
 .commercial-feature{grid-column:span 2;}
 @media(max-width:900px){.commercial-object-grid{grid-template-columns:repeat(2,minmax(0,1fr));}.commercial-feature{grid-column:auto;}}
 @media(max-width:560px){.commercial-object-grid{grid-template-columns:1fr;}}
+
+/* v145: homepage hierarchy */
+body.home .experience-proof .proof-panel{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);align-items:center;gap:clamp(18px,3vw,36px);padding:clamp(20px,3.5vw,40px)}
+body.home .experience-proof .proof-panel>div{min-width:0}
+body.home .experience-proof .proof-panel h2{font-size:clamp(25px,3vw,36px)!important;line-height:1.18!important;margin:.45rem 0 1rem!important;overflow-wrap:break-word}
+body.home .experience-proof .proof-panel p{font-size:clamp(15px,1.3vw,17px)!important;line-height:1.58!important;margin:0 0 .85em!important}
+body.home .work-process-real .process-card-caption{flex:1;min-height:0!important;padding:14px!important;gap:10px!important;align-items:flex-start!important}
+body.home .work-process-real .process-card-text{min-width:0}
+body.home .work-process-real .process-card-text h3{font-size:clamp(15px,1.45vw,19px)!important;line-height:1.25!important;margin:0 0 6px!important;color:#fff!important}
+body.home .work-process-real .process-card-text p{font-size:14px!important;line-height:1.45!important;color:rgba(255,255,255,.8)!important;font-weight:500!important;margin:0!important}
+@media(max-width:900px){body.home .experience-proof .proof-panel{grid-template-columns:minmax(0,1fr);gap:20px}}
+@media(max-width:780px){body.home .experience-proof .proof-panel{border-radius:18px;padding:22px}body.home .work-process-real .process-card-caption{padding:10px!important;gap:8px!important}body.home .work-process-real .process-card-text h3{font-size:15px!important}body.home .work-process-real .process-card-text p{font-size:13px!important}}
+@media(max-width:390px){body.home .experience-proof .proof-panel{padding:18px}body.home .experience-proof .proof-panel h2{font-size:25px!important}}
