@@ -233,3 +233,9 @@ body.template-2026.home .work-process-real .process-card-text p{
   body.template-2026.home .work-process-real .process-card-text h3{font-size:13px!important;min-height:5.2em!important}
   body .mobile-contact-bar .mobile-contact-btn{font-size:13px!important;gap:6px!important}
 }
+
+/* v147: accessible contact colors (white foreground) */
+@media(max-width:780px){
+  body .mobile-contact-bar .mobile-contact-btn--telegram{background:#0879ac!important;color:#fff!important}
+  body .mobile-contact-bar .mobile-contact-btn--call{background:#b84d08!important;color:#fff!important}
+}
