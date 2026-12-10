@@ -239,3 +239,40 @@ body.template-2026.home .work-process-real .process-card-text p{
   body .mobile-contact-bar .mobile-contact-btn--telegram{background:#0879ac!important;color:#fff!important}
   body .mobile-contact-bar .mobile-contact-btn--call{background:#b84d08!important;color:#fff!important}
 }
+
+
+/* v148: scoped contrast for portfolio navigation and estimate cards */
+.home-real-works .home-real-works-action .btn-outline {
+  color:#111821!important;
+  border-color:#475569!important;
+  background:#fff!important;
+}
+.home-real-works .home-real-works-action .btn-outline:hover,
+.home-real-works .home-real-works-action .btn-outline:focus-visible {
+  color:#fff!important;
+  background:#111821!important;
+  border-color:#111821!important;
+}
+.home-real-works .home-real-works-action .btn-outline:focus-visible {
+  outline:2px solid #111821;
+  outline-offset:3px;
+}
+.seo-card:has(> a.text-link[href*="stoimost-krovelnyh-rabot"]),
+.seo-card:has(> a.text-link[href*="vartist-pokrivelnykh-robit"]) {
+  background:#0f1720!important;
+  color:#fff!important;
+}
+.seo-card:has(> a.text-link[href*="stoimost-krovelnyh-rabot"]) > :is(h2,p,a.text-link),
+.seo-card:has(> a.text-link[href*="vartist-pokrivelnykh-robit"]) > :is(h2,p,a.text-link) {
+  color:#fff!important;
+}
+.seo-card:has(> a.text-link[href*="stoimost-krovelnyh-rabot"]) > a.text-link,
+.seo-card:has(> a.text-link[href*="vartist-pokrivelnykh-robit"]) > a.text-link {
+  text-decoration:underline!important;
+  text-underline-offset:3px;
+}
+.seo-card:has(> a.text-link[href*="stoimost-krovelnyh-rabot"]) > a.text-link:focus-visible,
+.seo-card:has(> a.text-link[href*="vartist-pokrivelnykh-robit"]) > a.text-link:focus-visible {
+  outline:2px solid #fff;
+  outline-offset:3px;
+}
