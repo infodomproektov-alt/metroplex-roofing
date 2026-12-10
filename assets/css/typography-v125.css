@@ -243,6 +243,7 @@ body.template-2026.home .work-process-real .process-card-text p{
 
 /* v148: scoped contrast for portfolio navigation and estimate cards */
 .home-real-works .home-real-works-action .btn-outline {
+  transition-property:transform,box-shadow!important;
   color:#111821!important;
   border-color:#475569!important;
   background:#fff!important;
