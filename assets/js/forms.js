@@ -28,6 +28,7 @@
       form.setAttribute('aria-busy', 'true');
       status.textContent = messages.sending;
       track('form_submit_attempt');
+      const mayCountLead = window.metroplexAnalytics?.mayCountLead() === true;
       try {
         const fd = new FormData(form);
         fd.set('page', location.href);
@@ -41,7 +42,12 @@
         const data = await res.json();
         if (!res.ok || data.ok !== true) throw new Error('send_failed');
         status.textContent = messages.success;
-        if (!fd.get('website')) track('form_submit_success');
+        if (!fd.get('website')) {
+          track('form_submit_success');
+          if (mayCountLead && data.delivered === true) {
+            try { window.metroplexAnalytics?.leadDelivered(); } catch (_) {}
+          }
+        }
         form.reset();
         started = false;
       } catch (err) {

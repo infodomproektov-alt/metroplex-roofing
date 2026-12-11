@@ -39,7 +39,7 @@ exports.handler = async (event) => {
     if (!tgRes.ok || !tgData || tgData.ok !== true || !tgData.result || !tgData.result.message_id) {
       return { statusCode: 502, headers, body: JSON.stringify({ ok: false, error: 'telegram_failed' }) };
     }
-    return { statusCode: 200, headers, body: JSON.stringify({ ok: true }) };
+    return { statusCode: 200, headers, body: JSON.stringify({ ok: true, delivered: true }) };
   } catch (error) {
     return { statusCode: 500, headers, body: JSON.stringify({ ok: false, error: 'server_error' }) };
   }
