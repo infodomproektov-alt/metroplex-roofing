@@ -189,6 +189,17 @@
     }
     panel.append(text, privacy, actions);
     top.before(panel);
+    const header = document.querySelector('.header');
+    const keepConsentBelowHeader = () => {
+      const css = header && getComputedStyle(header);
+      const fixedHeight = css?.position === 'fixed'
+        ? header.getBoundingClientRect().height + Math.max(0, parseFloat(css.top) || 0)
+        : 0;
+      panel.style.paddingTop = (Math.ceil(fixedHeight) + 12) + 'px';
+    };
+    keepConsentBelowHeader();
+    window.addEventListener('resize', keepConsentBelowHeader, { passive: true });
+    if (header && typeof ResizeObserver === 'function') new ResizeObserver(keepConsentBelowHeader).observe(header);
     settings = document.createElement('button');
     settings.type = 'button';
     settings.dataset.analyticsSettings = '';
