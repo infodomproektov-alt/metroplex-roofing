@@ -1,3 +1,13 @@
+function isLeadPhone(value) {
+  if (typeof value !== 'string' || !value || value.length > 48 ||
+      !/^\+?[0-9 \t\u00a0\u202f().-]+$/.test(value)) return false;
+  const compact = value.replace(/[ \t\u00a0\u202f().-]/g, '');
+  if (/^0[1-9][0-9]{8}$/.test(compact)) return true;
+  const international = compact.startsWith('00') ? '+' + compact.slice(2) : compact;
+  if (international.startsWith('+380')) return /^\+380[0-9]{9}$/.test(international);
+  return /^\+[1-9][0-9]{7,14}$/.test(international);
+}
+
 exports.handler = async (event) => {
   const headers = {
     'Access-Control-Allow-Origin': '*',
@@ -11,8 +21,12 @@ exports.handler = async (event) => {
   try {
     const data = JSON.parse(event.body || '{}');
     if (data.website) return { statusCode: 200, headers, body: JSON.stringify({ ok: true }) };
-    const phone = String(data.phone || '').trim();
+    const phone = typeof data.phone === 'string' ? data.phone.trim() : '';
+    if (data.phone != null && typeof data.phone !== 'string') {
+      return { statusCode: 400, headers, body: JSON.stringify({ ok: false, error: 'phone_invalid' }) };
+    }
     if (!phone) return { statusCode: 400, headers, body: JSON.stringify({ ok: false, error: 'phone_required' }) };
+    if (!isLeadPhone(phone)) return { statusCode: 400, headers, body: JSON.stringify({ ok: false, error: 'phone_invalid' }) };
 
     const token = process.env.TG_BOT_TOKEN;
     const chatId = process.env.TG_CHAT_ID;

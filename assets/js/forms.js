@@ -1,10 +1,21 @@
 (() => {
+  function isLeadPhone(value) {
+    if (typeof value !== 'string' || !value || value.length > 48 ||
+        !/^\+?[0-9 \t\u00a0\u202f().-]+$/.test(value)) return false;
+    const compact = value.replace(/[ \t\u00a0\u202f().-]/g, '');
+    if (/^0[1-9][0-9]{8}$/.test(compact)) return true;
+    const international = compact.startsWith('00') ? '+' + compact.slice(2) : compact;
+    if (international.startsWith('+380')) return /^\+380[0-9]{9}$/.test(international);
+    return /^\+[1-9][0-9]{7,14}$/.test(international);
+  }
   const uk = document.documentElement.lang.toLowerCase().startsWith('uk');
   const messages = uk ? {
+    invalidPhone: 'Вкажіть повний номер телефону, наприклад +380 XX XXX XX XX.',
     sending: 'Надсилаємо заявку…',
     success: 'Заявку отримано. Ми зв’яжемося з вами.',
     failure: 'Не вдалося надіслати заявку. Зателефонуйте або напишіть у Telegram.'
   } : {
+    invalidPhone: 'Укажите полный номер телефона, например +380 XX XXX XX XX.',
     sending: 'Отправляем заявку…',
     success: 'Заявка получена. Мы свяжемся с вами.',
     failure: 'Не удалось отправить заявку. Позвоните или напишите в Telegram.'
@@ -14,6 +25,8 @@
     const status = form.querySelector('.form-status');
     const btn = form.querySelector('button[type="submit"]');
     if (!status || !btn) return;
+    const phone = form.querySelector('input[name="phone"]');
+    phone?.addEventListener('input', () => phone.setCustomValidity(''));
     let started = false;
     let sending = false;
     const track = event => window.dataLayer.push({event, form_id: form.id || 'lead_form'});
@@ -22,7 +35,12 @@
     });
     form.addEventListener('submit', async e => {
       e.preventDefault();
-      if (sending || !form.reportValidity()) return;
+      if (sending) return;
+      if (phone) {
+        const value = phone.value.trim();
+        phone.setCustomValidity(!value || isLeadPhone(value) ? '' : messages.invalidPhone);
+      }
+      if (!form.reportValidity()) return;
       sending = true;
       btn.disabled = true;
       form.setAttribute('aria-busy', 'true');
@@ -40,6 +58,11 @@
           body: JSON.stringify(Object.fromEntries(fd))
         });
         const data = await res.json();
+        if (data.error === 'phone_invalid') {
+          status.textContent = messages.invalidPhone;
+          track('form_submit_error');
+          return;
+        }
         if (!res.ok || data.ok !== true) throw new Error('send_failed');
         status.textContent = messages.success;
         if (!fd.get('website')) {
