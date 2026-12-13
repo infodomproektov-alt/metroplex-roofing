@@ -1,3 +1,36 @@
+// Keep this closed vocabulary identical in forms.js and send-lead.js.
+// Free-form tracking values can contain personal data.
+function safeUtm(raw) {
+  if (typeof raw !== 'string' || raw.length > 2048) return '';
+  const params = new URLSearchParams(raw);
+  const safe = new URLSearchParams();
+  const allowed = {
+    utm_source: ['google', 'bing', 'facebook', 'instagram', 'telegram', 'youtube', 'meta', 'linkedin', 'newsletter'],
+    utm_medium: ['cpc', 'ppc', 'organic', 'social', 'paid_social', 'referral', 'email', 'display'],
+    utm_campaign: ['brand', 'roofing', 'pvh', 'pvc', 'commercial', 'kharkiv', 'metroplex']
+  };
+  for (const [key, values] of Object.entries(allowed)) {
+    const entries = params.getAll(key);
+    if (entries.length === 1 && values.includes(entries[0].toLowerCase())) {
+      safe.set(key, entries[0].toLowerCase());
+    }
+  }
+  return safe.toString();
+}
+
+function safePage(raw) {
+  if (typeof raw !== 'string') return '';
+  try {
+    const url = new URL(raw);
+    if (url.protocol !== 'https:' || url.username || url.password || url.port) return '';
+    if (!/^(?:metroplex-krovlya\.kh\.ua|(?:[a-z0-9-]+--)?metroplex-roofing\.netlify\.app)$/.test(url.hostname)) return '';
+    if (!/^\/(?:ru|uk)\/(?:uslugi\/|posluhy\/)?(?:[a-z-]+(?:\.html)?)?$/.test(url.pathname)) return '';
+    return url.origin + url.pathname;
+  } catch {
+    return '';
+  }
+}
+
 function isLeadPhone(value) {
   if (typeof value !== 'string' || !value || value.length > 48 ||
       !/^\+?[0-9 \t\u00a0\u202f().-]+$/.test(value)) return false;
@@ -32,6 +65,8 @@ exports.handler = async (event) => {
     const chatId = process.env.TG_CHAT_ID;
     if (!token || !chatId) return { statusCode: 500, headers, body: JSON.stringify({ ok: false, error: 'env_not_configured' }) };
 
+    const page = safePage(data.page);
+    const utm = safeUtm(data.utm);
     const text = [
       'Новая заявка METROPLEX',
       `Телефон: ${phone}`,
@@ -39,9 +74,9 @@ exports.handler = async (event) => {
       data.object_type ? `Тип объекта: ${data.object_type}` : '',
       data.service ? `Задача: ${data.service}` : '',
       data.message ? `Сообщение: ${data.message}` : '',
-      data.page ? `Страница: ${data.page}` : '',
+      page ? `Страница: ${page}` : '',
       data.language ? `Язык: ${data.language}` : '',
-      data.utm ? `UTM: ${data.utm}` : ''
+      utm ? `UTM: ${utm}` : ''
     ].filter(Boolean).join('\n');
 
     const tgRes = await fetch(`https://api.telegram.org/bot${token}/sendMessage`, {
