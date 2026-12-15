@@ -1,24 +1,59 @@
-# METROPLEX КРОВЛЯ / METROPLEX ПОКРІВЛЯ
+# METROPLEX ПОКРІВЛЯ / METROPLEX КРОВЛЯ
 
-> Специализированное кровельное подразделение METROPLEX. Покрівельні роботи у Харкові та області для приватних і комерційних об’єктів від 70 м². Досвід компанії у проєктуванні та малоповерховому будівництві з 2017 року.
+> METROPLEX ПОКРІВЛЯ є спеціалізованим підрозділом METROPLEX. Проєктуємо та монтуємо плоскі й скатні покрівлі у Харкові та Харківській області.
 
-## Українська версія
-- [Головна](https://metroplex-krovlya.kh.ua/uk/)
-- [Вартість покрівельних робіт](https://metroplex-krovlya.kh.ua/uk/vartist-pokrivelnykh-robit.html)
-- [Комерційні покрівлі](https://metroplex-krovlya.kh.ua/uk/posluhy/komertsiini-pokrivli-kharkiv.html)
+METROPLEX КРОВЛЯ является специализированным подразделением METROPLEX. Проектируем и монтируем плоские и скатные кровли в Харькове и Харьковской области.
+
+## UA · Послуги та вартість
+
+- [Головна](https://metroplex-krovlya.kh.ua/uk/): Харків і область, приватні та комерційні об’єкти від 70 м².
+- [Монтаж плоскої покрівлі у Харкові](https://metroplex-krovlya.kh.ua/uk/posluhy/pvh-membrana-kharkiv.html): Влаштування плоскої покрівлі з ПВХ-мембрани для складів, торговельних центрів, виробничих і житлових будівель.
+- [Комерційні покрівлі](https://metroplex-krovlya.kh.ua/uk/posluhy/komertsiini-pokrivli-kharkiv.html): Вибір системи для плоских і скатних дахів з урахуванням роботи підприємства.
+- [Проєктування покрівлі](https://metroplex-krovlya.kh.ua/uk/posluhy/proiektuvannia-pokrivli-kharkiv.html): Ухили, водовідведення, вентиляція та вузли примикань.
+- [Утеплення покрівлі](https://metroplex-krovlya.kh.ua/uk/posluhy/uteplennia-pokrivli-kharkiv.html)
+- [Монтаж металочерепиці](https://metroplex-krovlya.kh.ua/uk/posluhy/metalocherepytsia-kharkiv.html)
+- [Фальцева покрівля](https://metroplex-krovlya.kh.ua/uk/posluhy/faltseva-pokrivlia-kharkiv.html)
+- [Монтаж бітумної черепиці](https://metroplex-krovlya.kh.ua/uk/posluhy/miaka-pokrivlia-kharkiv.html)
+- [Покрівля з профнастилу](https://metroplex-krovlya.kh.ua/uk/posluhy/profnastyl-kharkiv.html)
+- [Вартість покрівельних робіт](https://metroplex-krovlya.kh.ua/uk/vartist-pokrivelnykh-robit.html): Для розрахунку враховуємо дані об’єкта, склад робіт і технічне рішення.
+
+## UA · Приклади робіт
+
+- [Супермаркет «Посад» у Харкові](https://metroplex-krovlya.kh.ua/uk/keisy/supermarket-posad-pvh.html): Фотографії мембранної покрівлі, парапетів, примикань і проходок.
+- [Промислова будівля](https://metroplex-krovlya.kh.ua/uk/keisy/industrial-pvh-installation.html): Етапи монтажу ПВХ-мембрани.
+- [Приватний будинок](https://metroplex-krovlya.kh.ua/uk/keisy/private-house-pvh.html): Плоска покрівля з ПВХ-мембрани.
 - [Виконані роботи](https://metroplex-krovlya.kh.ua/uk/works.html)
-- [Блог](https://metroplex-krovlya.kh.ua/uk/blog/)
-- [Контакти](https://metroplex-krovlya.kh.ua/uk/contacts.html)
 
-## Русская версия
-- [Главная](https://metroplex-krovlya.kh.ua/ru/)
-- [Стоимость кровельных работ](https://metroplex-krovlya.kh.ua/ru/stoimost-krovelnyh-rabot.html)
-- [Коммерческие кровли](https://metroplex-krovlya.kh.ua/ru/uslugi/kommercheskie-krovli-harkov.html)
+## UA · Компанія та контакти
+
+- [Про METROPLEX](https://metroplex-krovlya.kh.ua/uk/about.html): Компанія займається проєктуванням і малоповерховим будівництвом з 2017 року.
+- [Технічний підхід](https://metroplex-krovlya.kh.ua/uk/tekhnichnyi-pidkhid.html): Як обираємо покрівельну систему та перевіряємо якість монтажу.
+- [Блог про покрівлю](https://metroplex-krovlya.kh.ua/uk/blog/)
+- [Контакти в Харкові](https://metroplex-krovlya.kh.ua/uk/contacts.html)
+
+## RU · Услуги и стоимость
+
+- [Главная](https://metroplex-krovlya.kh.ua/ru/): Харьков и область, частные и коммерческие объекты от 70 м².
+- [Монтаж плоской кровли в Харькове](https://metroplex-krovlya.kh.ua/ru/uslugi/pvh-membrana-harkov.html): Устройство плоской кровли из ПВХ-мембраны для складов, торговых центров, производственных и жилых зданий.
+- [Коммерческие кровли](https://metroplex-krovlya.kh.ua/ru/uslugi/kommercheskie-krovli-harkov.html): Выбор системы для плоских и скатных крыш с учётом режима работы предприятия.
+- [Проектирование кровли](https://metroplex-krovlya.kh.ua/ru/uslugi/proektirovanie-krovli-harkov.html): Уклоны, водоотведение, вентиляция и узлы примыканий.
+- [Утепление кровли](https://metroplex-krovlya.kh.ua/ru/uslugi/uteplenie-krovli-harkov.html)
+- [Монтаж металлочерепицы](https://metroplex-krovlya.kh.ua/ru/uslugi/metallocherepitsa-harkov.html)
+- [Фальцевая кровля](https://metroplex-krovlya.kh.ua/ru/uslugi/faltsevaya-krovlya-harkov.html)
+- [Монтаж битумной черепицы](https://metroplex-krovlya.kh.ua/ru/uslugi/myagkaya-krovlya-harkov.html)
+- [Кровля из профнастила](https://metroplex-krovlya.kh.ua/ru/uslugi/profnastil-harkov.html)
+- [Стоимость кровельных работ](https://metroplex-krovlya.kh.ua/ru/stoimost-krovelnyh-rabot.html): Для расчёта учитываем данные объекта, состав работ и техническое решение.
+
+## RU · Примеры работ
+
+- [Супермаркет «Посад» в Харькове](https://metroplex-krovlya.kh.ua/ru/cases/supermarket-posad-pvh.html): Фотографии мембранной кровли, парапетов, примыканий и проходок.
+- [Промышленное здание](https://metroplex-krovlya.kh.ua/ru/cases/industrial-pvh-installation.html): Этапы монтажа ПВХ-мембраны.
+- [Частный дом](https://metroplex-krovlya.kh.ua/ru/cases/private-house-pvh.html): Плоская кровля из ПВХ-мембраны.
 - [Выполненные работы](https://metroplex-krovlya.kh.ua/ru/works.html)
-- [Блог](https://metroplex-krovlya.kh.ua/ru/blog/)
-- [Контакты](https://metroplex-krovlya.kh.ua/ru/contacts.html)
 
-## Услуги / Послуги
-ПВХ-мембрана, металлочерепица / металочерепиця, фальцевая / фальцева кровля, битумная черепица / бітумна черепиця, профнастил, проектирование / проєктування кровли.
+## RU · Компания и контакты
 
-Цены определяются по исходным данным объекта, составу работ и техническому решению. Вартість визначається за вихідними даними об’єкта, складом робіт і технічним рішенням.
+- [О METROPLEX](https://metroplex-krovlya.kh.ua/ru/about.html): Компания занимается проектированием и малоэтажным строительством с 2017 года.
+- [Технический подход](https://metroplex-krovlya.kh.ua/ru/tehnicheskiy-podhod.html): Как выбираем кровельную систему и проверяем качество монтажа.
+- [Блог о кровле](https://metroplex-krovlya.kh.ua/ru/blog/)
+- [Контакты в Харькове](https://metroplex-krovlya.kh.ua/ru/contacts.html)
