@@ -7,7 +7,8 @@ METROPLEX КРОВЛЯ является специализированным п�
 ## UA · Послуги та вартість
 
 - [Головна](https://metroplex-krovlya.kh.ua/uk/): Харків і область, приватні та комерційні об’єкти від 70 м².
-- [Монтаж плоскої покрівлі у Харкові](https://metroplex-krovlya.kh.ua/uk/posluhy/pvh-membrana-kharkiv.html): Влаштування плоскої покрівлі з ПВХ-мембрани для складів, торговельних центрів, виробничих і житлових будівель.
+- [Монтаж плоскої покрівлі у Харкові](https://metroplex-krovlya.kh.ua/uk/posluhy/montazh-ploskoi-pokrivli-kharkiv.html): Ухили, утеплення, водовідведення та гідроізоляція для складів, магазинів і цехів від 70 м².
+- [Монтаж ПВХ-мембрани](https://metroplex-krovlya.kh.ua/uk/posluhy/pvh-membrana-kharkiv.html): Влаштування плоскої покрівлі з ПВХ-мембрани для складів, торговельних центрів, виробничих і житлових будівель.
 - [Комерційні покрівлі](https://metroplex-krovlya.kh.ua/uk/posluhy/komertsiini-pokrivli-kharkiv.html): Вибір системи для плоских і скатних дахів з урахуванням роботи підприємства.
 - [Проєктування покрівлі](https://metroplex-krovlya.kh.ua/uk/posluhy/proiektuvannia-pokrivli-kharkiv.html): Ухили, водовідведення, вентиляція та вузли примикань.
 - [Утеплення покрівлі](https://metroplex-krovlya.kh.ua/uk/posluhy/uteplennia-pokrivli-kharkiv.html)
@@ -34,7 +35,8 @@ METROPLEX КРОВЛЯ является специализированным п�
 ## RU · Услуги и стоимость
 
 - [Главная](https://metroplex-krovlya.kh.ua/ru/): Харьков и область, частные и коммерческие объекты от 70 м².
-- [Монтаж плоской кровли в Харькове](https://metroplex-krovlya.kh.ua/ru/uslugi/pvh-membrana-harkov.html): Устройство плоской кровли из ПВХ-мембраны для складов, торговых центров, производственных и жилых зданий.
+- [Монтаж плоской кровли в Харькове](https://metroplex-krovlya.kh.ua/ru/uslugi/montazh-ploskoy-krovli-harkov.html): Уклоны, утепление, водоотвод и гидроизоляция для складов, магазинов и цехов от 70 м².
+- [Монтаж ПВХ-мембраны](https://metroplex-krovlya.kh.ua/ru/uslugi/pvh-membrana-harkov.html): Устройство плоской кровли из ПВХ-мембраны для складов, торговых центров, производственных и жилых зданий.
 - [Коммерческие кровли](https://metroplex-krovlya.kh.ua/ru/uslugi/kommercheskie-krovli-harkov.html): Выбор системы для плоских и скатных крыш с учётом режима работы предприятия.
 - [Проектирование кровли](https://metroplex-krovlya.kh.ua/ru/uslugi/proektirovanie-krovli-harkov.html): Уклоны, водоотведение, вентиляция и узлы примыканий.
 - [Утепление кровли](https://metroplex-krovlya.kh.ua/ru/uslugi/uteplenie-krovli-harkov.html)
