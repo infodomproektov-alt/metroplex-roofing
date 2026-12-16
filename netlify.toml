@@ -3,6 +3,10 @@
   publish = "."
   functions = "netlify/functions"
 
+[build.processing.html]
+  # Keep generated internal links aligned with canonical .html routes.
+  pretty_urls = false
+
 [[redirects]]
   from = "/"
   to = "/uk/"
