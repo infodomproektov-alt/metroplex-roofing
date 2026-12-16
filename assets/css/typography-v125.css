@@ -277,3 +277,43 @@ body.template-2026.home .work-process-real .process-card-text p{
   outline:2px solid #fff;
   outline-offset:3px;
 }
+
+/* Keep the existing Telegram contact accessible above the mobile breakpoint. */
+@media (min-width: 781px) {
+  body .mobile-contact-bar {
+    display: flex;
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    left: auto;
+    width: auto;
+    padding: 0;
+    background: transparent;
+    z-index: 1100;
+  }
+  body .mobile-contact-bar .mobile-contact-btn--call {
+    display: none;
+  }
+  body .mobile-contact-bar .mobile-contact-btn--telegram {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    padding: 0 18px;
+    border-radius: 12px;
+    background: #086b98;
+    color: #fff;
+    font: inherit;
+    font-weight: 700;
+    text-decoration: none;
+    box-shadow: 0 4px 14px #071a304d;
+  }
+  body .mobile-contact-bar .mobile-contact-btn--telegram:hover {
+    background: #075577;
+  }
+  body .mobile-contact-bar .mobile-contact-btn--telegram:focus-visible {
+    outline: 3px solid #fff;
+    outline-offset: 2px;
+    box-shadow: 0 0 0 5px #17212b;
+  }
+}
