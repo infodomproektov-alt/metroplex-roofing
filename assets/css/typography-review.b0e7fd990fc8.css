@@ -1,0 +1,37 @@
+/* METROPLEX review: consistent heading scale and readable form fields. */
+body.article-page main .article-hero h1,
+  body.dynamic-blog-article main .article-hero h1,
+body.review-roof-case main h1 {
+  font-size: clamp(28px, calc(20px + 3vw), 52px) !important;
+  line-height: 1.12 !important;
+}
+@media (min-width: 600px) and (max-width: 780px) {
+  body.article-page main .article-hero h1,
+  body.dynamic-blog-article main .article-hero h1,
+  body.review-roof-case main h1 { font-size: clamp(35px, 5.2vw, 40px) !important; }
+}
+@media (max-width: 390px) {
+  body.technical-approach-page main .page-hero h1 { font-size: clamp(28px, 7.7vw, 30px) !important; }
+}
+body main form[data-lead-form] .field label,
+body.service-page main form[data-lead-form] .field label {
+  font-size: 14px !important;
+  line-height: 1.4 !important;
+}
+body main form[data-lead-form] .field :is(input:not([type=hidden]):not([type=checkbox]):not([type=radio]), select, textarea) {
+  font-size: 16px !important;
+}
+body.review-roof-cost main .section .section-head h2,
+body.review-roof-cost main .section .seo-card > h2 {
+  font-size: clamp(23px, 6vw, 34px) !important;
+  line-height: 1.17 !important;
+}
+body.review-roof-cost main .section .service-seo-card > h2 {
+  font-size: clamp(20px, 5vw, 28px) !important;
+  line-height: 1.2 !important;
+}
+@media (min-width: 781px) {
+  body.article-page main .article-hero h1,
+  body.dynamic-blog-article main .article-hero h1,
+  body.review-roof-case main h1 { font-size: clamp(38px, calc(20px + 2.5vw), 52px) !important; }
+}
