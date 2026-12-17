@@ -162,16 +162,21 @@
     }
   });
   function mount() {
-    const top = document.querySelector('main');
-    if (!top) return;
+    const main = document.querySelector('main');
+    if (!main) return;
+    let footer = document.querySelector('.footer .container') || document.querySelector('footer');
+    if (!footer) {
+      footer = document.createElement('footer');
+      main.after(footer);
+    }
     const style = document.createElement('style');
-    style.textContent = '.mp-analytics{box-sizing:border-box;background:#f3f5f7;color:#17212b;padding:12px clamp(16px,4vw,56px);font-size:14px;line-height:1.45}.mp-analytics[hidden]{display:none!important}.mp-analytics p{margin:0 0 6px}.mp-analytics a{color:#234b72;text-decoration:underline}.mp-analytics-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.mp-analytics button{border:1px solid #17212b;border-radius:5px;background:#fff;color:#17212b;padding:7px 12px;min-height:44px;font:inherit;cursor:pointer}.mp-analytics button:focus-visible,[data-analytics-settings]:focus-visible{outline:3px solid #3366a1;outline-offset:2px}[data-analytics-settings]{background:transparent;color:inherit;border:none;padding:6px;text-decoration:underline;font:inherit;min-height:44px;cursor:pointer}';
+    style.textContent = '.mp-analytics{scroll-margin-bottom:96px;box-sizing:border-box;background:#f3f5f7;color:#17212b;padding:12px clamp(16px,4vw,56px);font-size:14px;line-height:1.45}.mp-analytics[hidden]{display:none!important}.mp-analytics p{margin:0 0 6px}.mp-analytics a{color:#234b72;text-decoration:underline}.mp-analytics-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.mp-analytics button{border:1px solid #17212b;border-radius:5px;background:#fff;color:#17212b;padding:7px 12px;min-height:44px;font:inherit;cursor:pointer}.mp-analytics button:focus-visible,[data-analytics-settings]:focus-visible{outline:3px solid #3366a1;outline-offset:2px}[data-analytics-settings]{background:transparent;color:inherit;border:none;padding:6px;text-decoration:underline;font:inherit;min-height:44px;cursor:pointer}';
     document.head.append(style);
     panel = document.createElement('section');
     panel.id = 'mp-analytics-options';
     panel.className = 'mp-analytics';
     panel.setAttribute('aria-label', uk ? 'Налаштування аналітики' : 'Настройки аналитики');
-    panel.hidden = choice !== null;
+    panel.hidden = true;
     const text = document.createElement('p');
     text.textContent = uk ? 'За вашою згодою Google Analytics враховує відвідування й успішні звернення. Без згоди сайт і форма працюють.' : 'С вашего согласия Google Analytics учитывает посещения и успешные заявки. Без согласия сайт и форма работают.';
     const privacy = document.createElement('a');
@@ -188,20 +193,9 @@
       actions.append(button);
     }
     panel.append(text, privacy, actions);
-    top.before(panel);
-    const header = document.querySelector('.header');
-    const keepConsentBelowHeader = () => {
-      const css = header && getComputedStyle(header);
-      const fixedHeight = css?.position === 'fixed'
-        ? header.getBoundingClientRect().height + Math.max(0, parseFloat(css.top) || 0)
-        : 0;
-      panel.style.paddingTop = (Math.ceil(fixedHeight) + 12) + 'px';
-    };
-    keepConsentBelowHeader();
-    window.addEventListener('resize', keepConsentBelowHeader, { passive: true });
-    if (header && typeof ResizeObserver === 'function') new ResizeObserver(keepConsentBelowHeader).observe(header);
     settings = document.createElement('button');
     settings.type = 'button';
+    settings.id = 'mp-analytics-settings';
     settings.dataset.analyticsSettings = '';
     settings.setAttribute('aria-controls', panel.id);
     settings.setAttribute('aria-expanded', String(!panel.hidden));
@@ -209,9 +203,9 @@
     settings.addEventListener('click', () => {
       panel.hidden = !panel.hidden;
       settings.setAttribute('aria-expanded', String(!panel.hidden));
-      if (!panel.hidden) panel.querySelector('button').focus();
+      if (!panel.hidden) panel.scrollIntoView({ block: 'nearest' });
     });
-    (document.querySelector('.footer .container') || document.querySelector('footer') || top).append(settings);
+    footer.append(settings, panel);
     if (choice === 'allow') enable();
     else disable();
     window.addEventListener('storage', e => {
@@ -220,7 +214,7 @@
       if (choice === next) return;
       choice = next;
       choice === 'allow' ? enable() : disable();
-      panel.hidden = choice !== null;
+      panel.hidden = true;
       settings.setAttribute('aria-expanded', String(!panel.hidden));
     });
   }
